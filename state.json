@@ -2156,6 +2156,16 @@
    "quantity": 99,
    "title": "Comp 7 Day NCL Cruise",
    "type": "QTY_UP"
+  },
+  {
+   "alerted": false,
+   "at": "2026-11-28T22:19:11+00:00",
+   "award_id": "11235",
+   "partner": "Norwegian Cruise Line",
+   "price": 250000,
+   "quantity": 94,
+   "title": "Comp 4-5 Night NCL Cruise",
+   "type": "QTY_UP"
   }
  ],
  "health": {
@@ -2217,7 +2227,7 @@
     "sailing": "1/03/2027",
     "ship": "Spectrum of the Seas, Royal Caribbean"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Spectrum of the Seas",
    "max_quantity": 0,
@@ -2342,17 +2352,17 @@
    "award_id": "11235",
    "destination": 8,
    "detail": {
-    "_fetched_at": "2026-11-28T20:09:41+00:00",
+    "_fetched_at": "2026-11-28T22:19:11+00:00",
     "_offer_id": 41228,
-    "book_by": "November 30, 2026",
+    "book_by": "December 31, 2026",
     "nights": "4-5 nights",
     "page_title": "4-5 Day Cruise to Bahamas from Jacksonville, FL",
     "port": "Jacksonville, FL",
-    "redeem_by": "12/31/2026 10:42:00 PM (UTC)",
+    "redeem_by": "1/1/2027 4:00:00 AM (UTC)",
     "sailing": "November 15, 2026 – December 18, 2027",
     "ship": "Norwegian Dawn"
    },
-   "expires": "2026-12-31T22:42:00+00:00",
+   "expires": "2027-01-01T04:00:00+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "max_quantity": 100,
@@ -2362,7 +2372,7 @@
    "partner": "Norwegian Cruise Line",
    "premium": false,
    "price": 250000,
-   "quantity": 93,
+   "quantity": 94,
    "short_description": null,
    "snipe": "NEW REWARD!",
    "status": "available",
@@ -2451,7 +2461,7 @@
     "sailing": "January 4 – April 9, 2027",
     "ship": "Norwegian Joy"
    },
-   "expires": "2026-12-31T23:01:00+00:00",
+   "expires": "2027-01-01T04:00:00+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "max_quantity": 100,
@@ -2461,7 +2471,7 @@
    "partner": "Norwegian Cruise Line",
    "premium": false,
    "price": 250000,
-   "quantity": 98,
+   "quantity": 95,
    "short_description": null,
    "snipe": "NEW REWARD!",
    "status": "available",
@@ -2517,7 +2527,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -2549,7 +2559,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -2581,7 +2591,7 @@
     "sailing": "1/17/2027",
     "ship": "Serenade of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Serenade of the Seas",
    "max_quantity": 5,
@@ -2647,7 +2657,7 @@
     "sailing": "1/18/2027",
     "ship": "Allure of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Allure of The Seas",
    "max_quantity": 5,
@@ -2746,7 +2756,7 @@
     "sailing": "3/11/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -2779,7 +2789,7 @@
     "sailing": "3/25/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -2812,7 +2822,7 @@
     "sailing": "3/29/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -2845,7 +2855,7 @@
     "sailing": "4/3/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 4,
@@ -2878,7 +2888,7 @@
     "sailing": "04/08/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -2911,7 +2921,7 @@
     "sailing": "04/17/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -2944,7 +2954,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -2977,7 +2987,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -2987,7 +2997,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 17500,
-   "quantity": 47,
+   "quantity": 46,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -3010,7 +3020,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -3043,7 +3053,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -3053,7 +3063,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 70000,
-   "quantity": 23,
+   "quantity": 21,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -3076,7 +3086,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -3109,7 +3119,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-28T21:32:05.2217624+00:00",
+   "expires": "2026-12-28T22:19:11.4628752+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
