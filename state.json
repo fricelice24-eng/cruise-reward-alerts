@@ -2656,6 +2656,16 @@
    "quantity": 91,
    "title": "Comp 7 Day NCL Cruise",
    "type": "QTY_UP"
+  },
+  {
+   "alerted": false,
+   "at": "2026-11-30T11:26:15+00:00",
+   "award_id": "11235",
+   "partner": "Norwegian Cruise Line",
+   "price": 500000,
+   "quantity": 95,
+   "title": "Comp 4-5 Night NCL Cruise",
+   "type": "QTY_UP"
   }
  ],
  "health": {
@@ -2667,7 +2677,7 @@
  },
  "initialized_at": "2026-11-16T08:53:33+00:00",
  "last_daily_summary": "2026-11-19",
- "last_sweep_at": "2026-11-30T10:16:32+00:00",
+ "last_sweep_at": "2026-11-30T11:26:15+00:00",
  "rewards": {
   "11020": {
    "award_id": "11020",
@@ -2717,7 +2727,7 @@
     "sailing": "1/03/2027",
     "ship": "Spectrum of the Seas, Royal Caribbean"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Spectrum of the Seas",
    "max_quantity": 0,
@@ -2842,7 +2852,7 @@
    "award_id": "11235",
    "destination": 8,
    "detail": {
-    "_fetched_at": "2026-11-29T19:28:32+00:00",
+    "_fetched_at": "2026-11-30T11:26:15+00:00",
     "_offer_id": 41228,
     "book_by": "December 31, 2026",
     "nights": "4-5 nights",
@@ -2862,7 +2872,7 @@
    "partner": "Norwegian Cruise Line",
    "premium": false,
    "price": 500000,
-   "quantity": 94,
+   "quantity": 95,
    "short_description": null,
    "snipe": "NEW REWARD!",
    "status": "available",
@@ -3017,7 +3027,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -3049,7 +3059,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -3081,7 +3091,7 @@
     "sailing": "1/17/2027",
     "ship": "Serenade of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Serenade of the Seas",
    "max_quantity": 5,
@@ -3147,7 +3157,7 @@
     "sailing": "1/18/2027",
     "ship": "Allure of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Allure of The Seas",
    "max_quantity": 5,
@@ -3246,7 +3256,7 @@
     "sailing": "3/11/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -3279,7 +3289,7 @@
     "sailing": "3/25/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -3312,7 +3322,7 @@
     "sailing": "3/29/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -3345,7 +3355,7 @@
     "sailing": "4/3/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 4,
@@ -3378,7 +3388,7 @@
     "sailing": "04/08/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -3411,7 +3421,7 @@
     "sailing": "04/17/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -3444,7 +3454,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -3477,7 +3487,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -3510,7 +3520,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -3543,7 +3553,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -3576,7 +3586,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -3609,7 +3619,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2026-12-30T10:16:32.9523275+00:00",
+   "expires": "2026-12-30T11:26:15.6463017+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
