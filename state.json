@@ -3426,6 +3426,16 @@
    "quantity": 46,
    "title": "$100 in Onboard Credit",
    "type": "QTY_UP"
+  },
+  {
+   "alerted": false,
+   "at": "2026-12-08T14:46:41+00:00",
+   "award_id": "4338",
+   "partner": "Royal Caribbean",
+   "price": 35000,
+   "quantity": 45,
+   "title": "$100 in Onboard Credit",
+   "type": "QTY_UP"
   }
  ],
  "health": {
@@ -3437,7 +3447,7 @@
  },
  "initialized_at": "2026-11-16T08:53:33+00:00",
  "last_daily_summary": "2026-11-19",
- "last_sweep_at": "2026-12-08T13:42:13+00:00",
+ "last_sweep_at": "2026-12-08T14:46:41+00:00",
  "rewards": {
   "11020": {
    "award_id": "11020",
@@ -3487,7 +3497,7 @@
     "sailing": "1/03/2027",
     "ship": "Spectrum of the Seas, Royal Caribbean"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Spectrum of the Seas",
    "max_quantity": 0,
@@ -3792,7 +3802,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -3824,7 +3834,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -3922,7 +3932,7 @@
     "sailing": "1/18/2027",
     "ship": "Allure of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Allure of The Seas",
    "max_quantity": 5,
@@ -4021,7 +4031,7 @@
     "sailing": "3/11/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4054,7 +4064,7 @@
     "sailing": "3/25/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4087,7 +4097,7 @@
     "sailing": "3/29/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4120,7 +4130,7 @@
     "sailing": "4/3/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 4,
@@ -4153,7 +4163,7 @@
     "sailing": "04/08/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4186,7 +4196,7 @@
     "sailing": "04/17/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4283,7 +4293,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -4306,17 +4316,17 @@
    "award_id": "4338",
    "destination": 8,
    "detail": {
-    "_fetched_at": "2026-12-08T03:41:36+00:00",
+    "_fetched_at": "2026-12-08T14:46:41+00:00",
     "_offer_id": 41854,
     "book_by": null,
     "nights": null,
     "page_title": "$100 in Onboard Credit",
     "port": null,
-    "redeem_by": "1/7/2027 3:41:37 AM (UTC)",
+    "redeem_by": "1/7/2027 2:46:44 PM (UTC)",
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:44.1819914+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -4326,7 +4336,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 35000,
-   "quantity": 44,
+   "quantity": 45,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -4349,7 +4359,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -4382,7 +4392,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -4415,7 +4425,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -4448,7 +4458,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-07T13:42:13.5991122+00:00",
+   "expires": "2027-01-07T14:46:42.0072782+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
