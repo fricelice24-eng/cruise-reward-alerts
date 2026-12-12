@@ -9,16 +9,6 @@
  "events": [
   {
    "alerted": false,
-   "at": "2026-11-16T13:07:56+00:00",
-   "award_id": "2485",
-   "partner": "Royal Caribbean",
-   "price": 30000,
-   "quantity": 40,
-   "title": "Wild Card 10% Discount",
-   "type": "QTY_UP"
-  },
-  {
-   "alerted": false,
    "at": "2026-11-16T15:50:33+00:00",
    "award_id": "4719",
    "partner": "Royal Caribbean",
@@ -4006,6 +3996,16 @@
    "quantity": 1,
    "title": "4NT Bahamas & Perfect Day",
    "type": "RESTOCK"
+  },
+  {
+   "alerted": false,
+   "at": "2026-12-12T00:09:58+00:00",
+   "award_id": "11475",
+   "partner": "Royal Caribbean",
+   "price": 600000,
+   "quantity": 0,
+   "title": "4NT Bahamas & Perfect Day",
+   "type": "SOLD_OUT"
   }
  ],
  "health": {
@@ -4373,7 +4373,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4405,7 +4405,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4471,7 +4471,7 @@
     "sailing": "1/22/2027",
     "ship": "Voyager of the Seas"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Voyager of the Seas",
    "max_quantity": 3,
@@ -4504,7 +4504,7 @@
     "sailing": "1/18/2027",
     "ship": "Allure of the Seas"
    },
-   "expires": "2027-01-10T23:10:58.1727236+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Allure of The Seas",
    "max_quantity": 5,
@@ -4514,9 +4514,9 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 450000,
-   "quantity": 5,
+   "quantity": 4,
    "short_description": null,
-   "snipe": "5 left",
+   "snipe": "4 left",
    "status": "available",
    "strike_price": null,
    "subtitle": "Royal Caribbean",
@@ -4537,7 +4537,7 @@
     "sailing": "1/25/2027",
     "ship": "Allure of the Seas"
    },
-   "expires": "2027-01-10T23:10:58.7856808+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Allure of The Seas",
    "max_quantity": 5,
@@ -4547,10 +4547,10 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 600000,
-   "quantity": 1,
+   "quantity": 0,
    "short_description": null,
-   "snipe": "1 left",
-   "status": "available",
+   "snipe": "sold out",
+   "status": "sold_out",
    "strike_price": null,
    "subtitle": "Royal Caribbean",
    "title": "4NT Bahamas & Perfect Day",
@@ -4570,7 +4570,7 @@
     "sailing": "2/11/2027",
     "ship": "Serenade of the Seas"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Serenade of the Seas",
    "max_quantity": 5,
@@ -4603,7 +4603,7 @@
     "sailing": "3/11/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-10T23:10:58.5669255+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4613,9 +4613,9 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 600000,
-   "quantity": 4,
+   "quantity": 2,
    "short_description": null,
-   "snipe": "4 left",
+   "snipe": "2 left",
    "status": "available",
    "strike_price": null,
    "subtitle": "Royal Caribbean",
@@ -4636,7 +4636,7 @@
     "sailing": "3/25/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-10T23:10:58.3950475+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4646,9 +4646,9 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 600000,
-   "quantity": 2,
+   "quantity": 1,
    "short_description": null,
-   "snipe": "2 left",
+   "snipe": "1 left",
    "status": "available",
    "strike_price": null,
    "subtitle": "Royal Caribbean",
@@ -4669,7 +4669,7 @@
     "sailing": "3/29/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4702,7 +4702,7 @@
     "sailing": "4/3/2027",
     "ship": "Liberty of the Seas"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 4,
@@ -4735,7 +4735,7 @@
     "sailing": "04/08/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4768,7 +4768,7 @@
     "sailing": "04/17/2027",
     "ship": "Liberty of the Seas, Radiance of the Seas"
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-26T01:42:12+00:00",
    "location": "Liberty of the Seas",
    "max_quantity": 5,
@@ -4865,7 +4865,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -4898,7 +4898,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -4908,7 +4908,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 35000,
-   "quantity": 41,
+   "quantity": 40,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -4931,7 +4931,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -4964,7 +4964,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -4997,7 +4997,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5030,7 +5030,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-10T23:10:56.5668914+00:00",
+   "expires": "2027-01-11T00:09:58.8914626+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
