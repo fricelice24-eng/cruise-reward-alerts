@@ -4017,7 +4017,7 @@
  },
  "initialized_at": "2026-11-16T08:53:33+00:00",
  "last_daily_summary": "2026-11-19",
- "last_sweep_at": "2026-12-18T13:51:42+00:00",
+ "last_sweep_at": "2026-12-18T18:28:24+00:00",
  "rewards": {
   "11020": {
    "award_id": "11020",
@@ -4373,7 +4373,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-17T13:51:43.178107+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4405,7 +4405,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-17T13:51:43.178107+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4941,7 +4941,7 @@
     "sailing": "2/7/2027",
     "ship": "Adventure of the Seas"
    },
-   "expires": "2026-12-24T13:51:43.178107+00:00",
+   "expires": "2026-12-24T18:28:25.2943415+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Adventure of the Seas",
    "max_quantity": 0,
@@ -4974,7 +4974,7 @@
     "sailing": "3/26/2027",
     "ship": "Voyager of the Seas"
    },
-   "expires": "2027-01-17T13:51:43.178107+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Voyager of the Seas",
    "max_quantity": 0,
@@ -5007,7 +5007,7 @@
     "sailing": "4/18/2027",
     "ship": "Spectrum of the Seas"
    },
-   "expires": "2027-01-17T13:51:43.178107+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Spectrum of the Seas",
    "max_quantity": 0,
@@ -5040,7 +5040,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-17T13:51:43.178107+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -5050,7 +5050,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 30000,
-   "quantity": 40,
+   "quantity": 38,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5073,7 +5073,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-17T13:51:44.5172512+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -5083,7 +5083,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 35000,
-   "quantity": 50,
+   "quantity": 47,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5106,7 +5106,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-17T13:51:44.6625109+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5139,7 +5139,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-17T13:51:44.8145316+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -5149,7 +5149,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 140000,
-   "quantity": 24,
+   "quantity": 20,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5172,7 +5172,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-17T13:51:43.178107+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5205,7 +5205,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-17T13:51:44.3343801+00:00",
+   "expires": "2027-01-17T18:28:25.2943415+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
