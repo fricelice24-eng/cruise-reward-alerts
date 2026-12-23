@@ -10,16 +10,6 @@
   {
    "alerted": false,
    "at": "2026-11-22T13:57:50+00:00",
-   "award_id": "4719",
-   "partner": "Royal Caribbean",
-   "price": 50000,
-   "quantity": 60,
-   "title": "$100 in FREEPLAY",
-   "type": "QTY_UP"
-  },
-  {
-   "alerted": false,
-   "at": "2026-11-22T13:57:50+00:00",
    "award_id": "11236",
    "partner": "Norwegian Cruise Line",
    "price": 500000,
@@ -4006,6 +3996,16 @@
    "quantity": 0,
    "title": "3-5 Day Cruise From FL",
    "type": "NEW"
+  },
+  {
+   "alerted": false,
+   "at": "2026-12-23T02:06:29+00:00",
+   "award_id": "11519",
+   "partner": "Norwegian Cruise Line",
+   "price": 250000,
+   "quantity": null,
+   "title": "3-5 Day Cruise From FL",
+   "type": "RESTOCK"
   }
  ],
  "health": {
@@ -4017,7 +4017,7 @@
  },
  "initialized_at": "2026-11-16T08:53:33+00:00",
  "last_daily_summary": "2026-11-19",
- "last_sweep_at": "2026-12-22T22:01:47+00:00",
+ "last_sweep_at": "2026-12-23T02:06:29+00:00",
  "rewards": {
   "11020": {
    "award_id": "11020",
@@ -4373,7 +4373,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4405,7 +4405,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4941,7 +4941,7 @@
     "sailing": "2/7/2027",
     "ship": "Adventure of the Seas"
    },
-   "expires": "2026-12-28T22:01:47.9870081+00:00",
+   "expires": "2026-12-29T02:06:29.775893+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Adventure of the Seas",
    "max_quantity": 0,
@@ -4974,7 +4974,7 @@
     "sailing": "3/26/2027",
     "ship": "Voyager of the Seas"
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Voyager of the Seas",
    "max_quantity": 0,
@@ -5007,7 +5007,7 @@
     "sailing": "4/18/2027",
     "ship": "Spectrum of the Seas"
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Spectrum of the Seas",
    "max_quantity": 0,
@@ -5030,34 +5030,34 @@
    "award_id": "11519",
    "destination": 8,
    "detail": {
-    "_fetched_at": "2026-12-22T22:01:47+00:00",
-    "_offer_id": 42205,
+    "_fetched_at": "2026-12-23T02:06:29+00:00",
+    "_offer_id": 42213,
     "book_by": "January 15, 2027",
     "nights": "3-5 days",
     "page_title": "3-5 Day Cruise from Florida: Early 2027",
     "port": "Jacksonville, Tampa, Port Canaveral and Miami, FL",
-    "redeem_by": "12/24/2026 6:51:54 AM (UTC)",
+    "redeem_by": "1/22/2027 2:06:32 AM (UTC)",
     "sailing": "January 11 – February 5, 2027",
     "ship": "Norwegian Dawn, Norwegian Gem, Norwegian Getaway, Norwegian Joy"
    },
-   "expires": "2026-12-24T06:51:54+00:00",
+   "expires": "2027-01-22T02:06:32.4321941+00:00",
    "first_seen": "2026-12-22T22:01:47+00:00",
    "location": "Various Ports",
    "max_quantity": 0,
    "missing_checks": 0,
-   "offer_id": 42205,
+   "offer_id": 42213,
    "outlet": "All Ships",
    "partner": "Norwegian Cruise Line",
    "premium": false,
-   "price": 500000,
-   "quantity": 0,
+   "price": 250000,
+   "quantity": null,
    "short_description": null,
-   "snipe": "sold out",
-   "status": "sold_out",
-   "strike_price": null,
+   "snipe": null,
+   "status": "available",
+   "strike_price": 500000,
    "subtitle": "Norwegian",
    "title": "3-5 Day Cruise From FL",
-   "url": "https://myvip.co/rewardstore/42205"
+   "url": "https://myvip.co/rewardstore/42213"
   },
   "2485": {
    "award_id": "2485",
@@ -5073,7 +5073,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -5106,7 +5106,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -5116,7 +5116,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 35000,
-   "quantity": 47,
+   "quantity": 46,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5139,7 +5139,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5172,7 +5172,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -5182,7 +5182,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 140000,
-   "quantity": 22,
+   "quantity": 21,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5205,7 +5205,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5238,7 +5238,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-21T22:01:47.9870081+00:00",
+   "expires": "2027-01-22T02:06:29.775893+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
