@@ -4017,7 +4017,7 @@
  },
  "initialized_at": "2026-11-16T08:53:33+00:00",
  "last_daily_summary": "2026-11-19",
- "last_sweep_at": "2026-12-31T03:24:02+00:00",
+ "last_sweep_at": "2026-12-31T11:21:24+00:00",
  "rewards": {
   "11020": {
    "award_id": "11020",
@@ -4373,7 +4373,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4405,7 +4405,7 @@
     "sailing": "Sailings departing by November 30, 2027",
     "ship": "Any ship (excluding Pride of America)"
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Various Ports",
    "missing_checks": 0,
@@ -4941,7 +4941,7 @@
     "sailing": "2/7/2027",
     "ship": "Adventure of the Seas"
    },
-   "expires": "2027-01-06T03:24:02.8929691+00:00",
+   "expires": "2027-01-06T11:21:25.0479642+00:00",
    "first_seen": "2026-12-16T08:49:08+00:00",
    "location": "Adventure of the Seas",
    "max_quantity": 0,
@@ -5041,7 +5041,7 @@
     "sailing": "January 11 – February 5, 2027",
     "ship": "Norwegian Dawn, Norwegian Gem, Norwegian Getaway, Norwegian Joy"
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-12-22T22:01:47+00:00",
    "location": "Various Ports",
    "max_quantity": 0,
@@ -5074,7 +5074,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -5107,7 +5107,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -5117,7 +5117,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 35000,
-   "quantity": 47,
+   "quantity": 46,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5140,7 +5140,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5173,7 +5173,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -5183,7 +5183,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 140000,
-   "quantity": 23,
+   "quantity": 19,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5206,7 +5206,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5239,7 +5239,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-30T03:24:02.8929691+00:00",
+   "expires": "2027-01-30T11:21:25.0479642+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
