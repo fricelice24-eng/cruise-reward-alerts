@@ -10,26 +10,6 @@
   {
    "alerted": false,
    "at": "2026-11-26T01:42:12+00:00",
-   "award_id": "11474",
-   "partner": "Royal Caribbean",
-   "price": 450000,
-   "quantity": 4,
-   "title": "3NT Bahamas & Perfect Day",
-   "type": "NEW"
-  },
-  {
-   "alerted": false,
-   "at": "2026-11-26T01:42:12+00:00",
-   "award_id": "11461",
-   "partner": "Royal Caribbean",
-   "price": 500000,
-   "quantity": 5,
-   "title": "4 NT Catalina & Ensenada",
-   "type": "NEW"
-  },
-  {
-   "alerted": false,
-   "at": "2026-11-26T01:42:12+00:00",
    "award_id": "11482",
    "partner": "Royal Caribbean",
    "price": 600000,
@@ -4006,6 +3986,26 @@
    "quantity": 60,
    "title": "$25 in Free Play",
    "type": "QTY_UP"
+  },
+  {
+   "alerted": false,
+   "at": "2027-01-02T01:50:04+00:00",
+   "award_id": "11530",
+   "partner": "Norwegian Cruise Line",
+   "price": 65000,
+   "quantity": null,
+   "title": "Enjoy $400 off at NCL",
+   "type": "NEW"
+  },
+  {
+   "alerted": false,
+   "at": "2027-01-02T01:50:04+00:00",
+   "award_id": "11531",
+   "partner": "Norwegian Cruise Line",
+   "price": 85000,
+   "quantity": null,
+   "title": "Enjoy $600 off at NCL",
+   "type": "NEW"
   }
  ],
  "health": {
@@ -4017,7 +4017,7 @@
  },
  "initialized_at": "2026-11-16T08:53:33+00:00",
  "last_daily_summary": "2026-11-19",
- "last_sweep_at": "2027-01-01T20:58:18+00:00",
+ "last_sweep_at": "2027-01-02T01:50:04+00:00",
  "rewards": {
   "11020": {
    "award_id": "11020",
@@ -5049,7 +5049,7 @@
     "sailing": "January 11 – February 5, 2027",
     "ship": "Norwegian Dawn, Norwegian Gem, Norwegian Getaway, Norwegian Joy"
    },
-   "expires": "2027-01-31T20:58:18.2523566+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-12-22T22:01:47+00:00",
    "location": "Various Ports",
    "max_quantity": 0,
@@ -5068,6 +5068,70 @@
    "title": "3-5 Day Cruise From FL",
    "url": "https://myvip.co/rewardstore/42213"
   },
+  "11530": {
+   "award_id": "11530",
+   "destination": 8,
+   "detail": {
+    "_fetched_at": "2027-01-02T01:50:04+00:00",
+    "_offer_id": 42261,
+    "book_by": null,
+    "nights": null,
+    "page_title": "Enjoy $400 off at Norwegian Cruise Line",
+    "port": "Various ports",
+    "redeem_by": "2/1/2027 1:50:06 AM (UTC)",
+    "sailing": "Sailings departing by December 31, 2027",
+    "ship": "Any ship (excluding Pride of America)"
+   },
+   "expires": "2027-02-01T01:50:06.4737138+00:00",
+   "first_seen": "2027-01-02T01:50:04+00:00",
+   "location": "Various Ports",
+   "missing_checks": 0,
+   "offer_id": 42261,
+   "outlet": "All Ships",
+   "partner": "Norwegian Cruise Line",
+   "premium": false,
+   "price": 65000,
+   "quantity": null,
+   "short_description": null,
+   "snipe": null,
+   "status": "available",
+   "strike_price": null,
+   "subtitle": "Norwegian",
+   "title": "Enjoy $400 off at NCL",
+   "url": "https://myvip.co/rewardstore/42261"
+  },
+  "11531": {
+   "award_id": "11531",
+   "destination": 8,
+   "detail": {
+    "_fetched_at": "2027-01-02T01:50:04+00:00",
+    "_offer_id": 42260,
+    "book_by": null,
+    "nights": null,
+    "page_title": "$600 off your next cruise with Norwegian",
+    "port": "Various ports",
+    "redeem_by": "2/1/2027 1:50:06 AM (UTC)",
+    "sailing": "Sailings departing by December 31, 2027",
+    "ship": "Any ship (excluding Pride of America)"
+   },
+   "expires": "2027-02-01T01:50:06.652761+00:00",
+   "first_seen": "2027-01-02T01:50:04+00:00",
+   "location": "Various Ports",
+   "missing_checks": 0,
+   "offer_id": 42260,
+   "outlet": "All Ships",
+   "partner": "Norwegian Cruise Line",
+   "premium": false,
+   "price": 85000,
+   "quantity": null,
+   "short_description": null,
+   "snipe": null,
+   "status": "available",
+   "strike_price": null,
+   "subtitle": "Norwegian",
+   "title": "Enjoy $600 off at NCL",
+   "url": "https://myvip.co/rewardstore/42260"
+  },
   "2485": {
    "award_id": "2485",
    "destination": 8,
@@ -5082,7 +5146,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-31T20:58:18.2523566+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 40,
@@ -5092,7 +5156,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 30000,
-   "quantity": 39,
+   "quantity": 38,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5115,7 +5179,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-31T20:58:18.2523566+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 50,
@@ -5125,7 +5189,7 @@
    "partner": "Royal Caribbean",
    "premium": true,
    "price": 35000,
-   "quantity": 43,
+   "quantity": 40,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5148,7 +5212,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-31T20:58:18.2523566+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5181,7 +5245,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-31T20:58:18.2523566+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 25,
@@ -5191,7 +5255,7 @@
    "partner": "Royal Caribbean",
    "premium": false,
    "price": 140000,
-   "quantity": 18,
+   "quantity": 15,
    "short_description": null,
    "snipe": null,
    "status": "available",
@@ -5214,7 +5278,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-31T20:58:18.2523566+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
@@ -5247,7 +5311,7 @@
     "sailing": null,
     "ship": null
    },
-   "expires": "2027-01-31T20:58:19.6422218+00:00",
+   "expires": "2027-02-01T01:50:05.0827313+00:00",
    "first_seen": "2026-11-16T08:53:33+00:00",
    "location": "Any Sailing",
    "max_quantity": 60,
